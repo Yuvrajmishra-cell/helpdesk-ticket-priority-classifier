@@ -1,0 +1,141 @@
+{
+  "dataset_path": "dataset/processed/cleaned_tickets.csv",
+  "target_column": "priority",
+  "input_features": [
+    "ticket_text",
+    "urgency_keyword_count",
+    "type",
+    "queue"
+  ],
+  "split": {
+    "train_rows": 13070,
+    "test_rows": 3268,
+    "test_size": 0.2,
+    "stratify": true,
+    "random_state": 42
+  },
+  "class_labels": [
+    "Normal",
+    "High",
+    "Urgent"
+  ],
+  "selection_metric": "macro_f1",
+  "best_model": {
+    "name": "RandomForestClassifier",
+    "macro_f1": 0.7817342596815089
+  },
+  "models": {
+    "DecisionTreeClassifier": {
+      "accuracy": 0.6248470012239902,
+      "macro_precision": 0.6110640754806057,
+      "macro_recall": 0.6111122141832861,
+      "macro_f1": 0.6109645475418526,
+      "confusion_matrix": [
+        [
+          363,
+          205,
+          107
+        ],
+        [
+          205,
+          841,
+          278
+        ],
+        [
+          118,
+          313,
+          838
+        ]
+      ],
+      "classification_report": {
+        "Normal": {
+          "precision": 0.5291545189504373,
+          "recall": 0.5377777777777778,
+          "f1-score": 0.5334313005143277,
+          "support": 675.0
+        },
+        "High": {
+          "precision": 0.6188373804267844,
+          "recall": 0.6351963746223565,
+          "f1-score": 0.6269101751770406,
+          "support": 1324.0
+        },
+        "Urgent": {
+          "precision": 0.6852003270645952,
+          "recall": 0.6603624901497241,
+          "f1-score": 0.6725521669341894,
+          "support": 1269.0
+        },
+        "accuracy": 0.6248470012239902,
+        "macro avg": {
+          "precision": 0.6110640754806057,
+          "recall": 0.6111122141832861,
+          "f1-score": 0.6109645475418526,
+          "support": 3268.0
+        },
+        "weighted avg": {
+          "precision": 0.6260829886846937,
+          "recall": 0.6248470012239902,
+          "f1-score": 0.6253255506796387,
+          "support": 3268.0
+        }
+      }
+    },
+    "RandomForestClassifier": {
+      "accuracy": 0.7876376988984088,
+      "macro_precision": 0.7865444020509841,
+      "macro_recall": 0.7776995469468311,
+      "macro_f1": 0.7817342596815089,
+      "confusion_matrix": [
+        [
+          489,
+          121,
+          65
+        ],
+        [
+          88,
+          1050,
+          186
+        ],
+        [
+          50,
+          184,
+          1035
+        ]
+      ],
+      "classification_report": {
+        "Normal": {
+          "precision": 0.7799043062200957,
+          "recall": 0.7244444444444444,
+          "f1-score": 0.7511520737327189,
+          "support": 675.0
+        },
+        "High": {
+          "precision": 0.7749077490774908,
+          "recall": 0.7930513595166163,
+          "f1-score": 0.7838745800671892,
+          "support": 1324.0
+        },
+        "Urgent": {
+          "precision": 0.8048211508553654,
+          "recall": 0.8156028368794326,
+          "f1-score": 0.8101761252446184,
+          "support": 1269.0
+        },
+        "accuracy": 0.7876376988984088,
+        "macro avg": {
+          "precision": 0.7865444020509841,
+          "recall": 0.7776995469468311,
+          "f1-score": 0.7817342596815089,
+          "support": 3268.0
+        },
+        "weighted avg": {
+          "precision": 0.7875554794714263,
+          "recall": 0.7876376988984088,
+          "f1-score": 0.7873289769626575,
+          "support": 3268.0
+        }
+      }
+    }
+  }
+}

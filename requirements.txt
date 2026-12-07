@@ -1,7 +1,8 @@
 # Data inspection, feature preparation, visualization, model training, app UI, and testing.
 pandas>=2.0,<3.0
 numpy>=1.24
-scikit-learn>=1.5
+# Keep this aligned with the version used to serialize best_priority_model.pkl.
+scikit-learn==1.9.1
 joblib>=1.4
 streamlit>=1.35
 pytest>=8.0

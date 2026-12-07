@@ -12,6 +12,9 @@ venv/
 # Local machine-learning artifacts (do not commit generated models)
 models/*
 !models/.gitkeep
+# Required inference artifacts for Streamlit Community Cloud.
+!models/best_priority_model.pkl
+!models/model_evaluation.json
 
 # Keep the original and processed dataset files out of Git by default.
 # Remove these rules only if the dataset's license permits sharing it.

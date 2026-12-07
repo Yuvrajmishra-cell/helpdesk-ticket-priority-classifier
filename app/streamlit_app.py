@@ -104,10 +104,16 @@ QUICK_DEMO_SAMPLES = (
 @st.cache_resource(show_spinner=False)
 def load_trained_pipeline(model_path: Path = MODEL_PATH) -> Any:
     """Load the saved Scikit-learn preprocessing + classification pipeline."""
+    model_path = Path(model_path)
+    # Resolve caller-supplied relative paths from the project root as well, so
+    # loading never changes behavior based on Streamlit's working directory.
+    if not model_path.is_absolute():
+        model_path = PROJECT_ROOT / model_path
     if not model_path.is_file():
         raise FileNotFoundError(
             f"Trained model not found at '{model_path}'. "
-            "Run `python src/train.py` from the project root first."
+            "The deployment must include `models/best_priority_model.pkl`. "
+            "Add the model artifact to the repository and redeploy."
         )
     return joblib.load(model_path)
 
