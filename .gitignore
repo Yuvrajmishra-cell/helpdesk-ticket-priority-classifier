@@ -1,0 +1,26 @@
+# Python-generated files
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# Notebook checkpoints & pytest cache
+.ipynb_checkpoints/
+.pytest_cache/
+
+# Local machine-learning artifacts (do not commit generated models)
+models/*
+!models/.gitkeep
+
+# Keep the original and processed dataset files out of Git by default.
+# Remove these rules only if the dataset's license permits sharing it.
+dataset/raw/*
+!dataset/raw/.gitkeep
+dataset/processed/*
+!dataset/processed/.gitkeep
+
+# OS/editor files
+.DS_Store
+.idea/
+.vscode/

@@ -1,0 +1,13 @@
+# Data inspection, feature preparation, visualization, model training, app UI, and testing.
+pandas>=2.0,<3.0
+numpy>=1.24
+scikit-learn>=1.5
+joblib>=1.4
+streamlit>=1.35
+pytest>=8.0
+matplotlib>=3.7
+seaborn>=0.13
+wordcloud>=1.9
+ipykernel>=6
+nbclient>=0.8
+nbformat>=5.0
